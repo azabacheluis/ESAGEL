@@ -1,0 +1,35 @@
+{
+  "name": "landing-logistica-esagel",
+  "version": "1.0.0",
+  "description": "Landing page profesional para Especialización en Gestión Estratégica de Logística - ESAGEL",
+  "main": "index.html",
+  "scripts": {
+    "start": "live-server --port=3000 --open=index.html",
+    "dev": "live-server --port=3000 --watch=.",
+    "serve": "python -m http.server 8000",
+    "build": "echo 'No build process needed for static site'",
+    "test": "echo 'No tests configured'"
+  },
+  "keywords": [
+    "landing-page",
+    "logistica",
+    "educacion",
+    "esagel",
+    "curso",
+    "especializacion",
+    "especializacion en linea"
+  ],
+  "author": "ESAGEL - Educación Ejecutiva",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tu-usuario/landing-logistica-esagel.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tu-usuario/landing-logistica-esagel/issues"
+  },
+  "homepage": "https://esagel.edu.pe",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}

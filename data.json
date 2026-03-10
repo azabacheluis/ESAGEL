@@ -1,0 +1,30 @@
+{
+  "course": {
+    "name": "Especialización en Gestión Estratégica de Logística",
+    "duration": "6 meses",
+    "sessions": 24,
+    "hours": 150,
+    "startDate": "2025-02-03",
+    "schedule": "Sábados 6:00 PM - 9:00 PM",
+    "modality": "Virtual en vivo vía Zoom"
+  },
+  "contact": {
+    "phone": "+51922514532",
+    "whatsapp": "https://wa.me/51922514532",
+    "email": "info@esagel.edu.pe",
+    "address": "Jr. Diego de Almagro 226 of. 301 - Trujillo Centro",
+    "ruc": "20606171189"
+  },
+  "social": {
+    "facebook": "https://facebook.com/esagel",
+    "instagram": "https://instagram.com/esagel",
+    "linkedin": "https://linkedin.com/company/esagel",
+    "youtube": "https://youtube.com/@esagel",
+    "tiktok": "https://tiktok.com/@esagel"
+  },
+  "stats": {
+    "students": 5000,
+    "companies": 30,
+    "satisfaction": 98
+  }
+}
